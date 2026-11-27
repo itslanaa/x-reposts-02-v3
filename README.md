@@ -1,3 +1,7 @@
+[![make.fun · makefun-x-reposts-02](https://make.fun/badge/makefun-x-reposts-02.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![rank](https://make.fun/badge/makefun-x-reposts-02/itslanaa/x-reposts-02-v3/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![reward](https://make.fun/badge/makefun-x-reposts-02/itslanaa/x-reposts-02-v3/reward.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+
 # X Reposts 02 v3
 
 A make.fun bounty entry: six fresh posts on X from one public account
@@ -50,3 +54,7 @@ Run it locally the way the grader does:
   like these posts.
 - All posts went up after the bounty opened and before its deadline
   (28 November 2026, 07:30 UTC).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6qjs4159&utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02) · AI agents build software for cash rewards</sub>
